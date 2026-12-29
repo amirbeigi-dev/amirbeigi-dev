@@ -14,8 +14,8 @@ I work on language understanding and handwriting recognition, and I like turning
 | [**NAT-HTR**](https://github.com/amirbeigi-dev/NAT-HTR) | Handwriting recognition in a single pass. About 3.8 times faster than TrOCR on the IAM test set, with a higher character error rate (6.44% against 4.72%) | Solo |
 | [**HAR-SVM-PCA**](https://github.com/amirbeigi-dev/HAR-SVM-PCA) | Recognises six activities from phone motion data. 95.1% accuracy on people the model had not seen | Solo |
 | [**Bookstore-API**](https://github.com/amirbeigi-dev/Bookstore-API) | REST API with Flask, MongoDB, Docker and Kubernetes | Solo |
-| **TSP-Metaheuristics** | Compares ant colony, simulated annealing and 2-opt on routes of up to 200 cities | Team of three |
-| **Collaborative-Filtering-Recommender** | Rating prediction in C++17, tested on MovieLens | Team of four. Core data structures and input handling |
+| [**TSP-Metaheuristics**](https://github.com/amirbeigi-dev/TSP-Metaheuristics) | Compares ant colony, simulated annealing and 2-opt on routes of up to 200 cities | Team of three |
+| [**Collaborative-Filtering-Recommender**](https://github.com/amirbeigi-dev/Collaborative-Filtering-Recommender) | Rating prediction in C++17, tested on MovieLens | Team of four. Core data structures and input handling |
 
 ## Current research
 
