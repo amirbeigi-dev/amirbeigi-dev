@@ -20,11 +20,11 @@ DistilBERT got the intent and every detail right on **81–92%** of commands acr
 
 ### [NAT-HTR](https://github.com/amirbeigi-dev/NAT-HTR): reading a handwritten line in one pass
 
-TrOCR writes a line one token at a time. I kept its image encoder and replaced the decoder with one that reads the whole line in a single pass. On the IAM test set it gets **6.44%** of characters wrong, against 4.72% for TrOCR. I am measuring the speed again, because TrOCR's published settings leave its decoder cache off and that slows it down.
+TrOCR writes a line one token at a time. I kept its image encoder and replaced the decoder with one that reads the whole line in a single pass. On the IAM test set it gets **6.44%** of characters wrong, against 4.72% for TrOCR. It is about **1.5 times faster** than TrOCR with its decoder cache on, and about 2.9 times faster with the cache off (Tesla T4).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/nat-htr-dark.png">
-  <img src="assets/nat-htr-light.png" alt="Character error rate: NAT-HTR 6.44%, TrOCR 4.72%. Time per image: NAT-HTR 16.4 ms, TrOCR with its decoder cache off 63.0 ms.">
+  <img src="assets/nat-htr-light.png" alt="Character error rate: NAT-HTR 6.44%, TrOCR 4.72%. Time per image on a T4: NAT-HTR 61.0 ms, TrOCR 90.8 ms with its decoder cache on and 175.3 ms with it off.">
 </picture>
 
 [How it works](https://github.com/amirbeigi-dev/NAT-HTR#how-it-works) · [Limitations](https://github.com/amirbeigi-dev/NAT-HTR#limitations)
