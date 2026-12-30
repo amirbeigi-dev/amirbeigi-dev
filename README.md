@@ -2,7 +2,7 @@
 
 I'm a final-year Artificial Intelligence Engineering student at Bahçeşehir University in Istanbul, graduating in June 2027. I work on models that read and understand language: spoken commands, handwriting, and the documents behind an answer.
 
-[LinkedIn](https://www.linkedin.com/in/amirhossein-beigi-2a09a12a3) · [Credly](https://www.credly.com/users/amirhossein-beigi.74456286)
+**[Portfolio](https://amirbeigi-dev.github.io)** · [LinkedIn](https://www.linkedin.com/in/amirhossein-beigi-2a09a12a3) · [Credly](https://www.credly.com/users/amirhossein-beigi.74456286)
 
 ## Main projects
 
