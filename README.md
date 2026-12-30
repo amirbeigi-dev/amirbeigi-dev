@@ -18,13 +18,13 @@ DistilBERT got the intent and every detail right on **81–92%** of commands acr
 
 [Watch the demo](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/docs/DEMO.md)
 
-### [NAT-HTR](https://github.com/amirbeigi-dev/NAT-HTR): faster handwriting recognition
+### [NAT-HTR](https://github.com/amirbeigi-dev/NAT-HTR): reading a handwritten line in one pass
 
-TrOCR writes a line one token at a time. I kept its image encoder and replaced the decoder with one that reads the whole line in a single pass. It ran about **3.8 times faster** on the IAM test set and made more mistakes.
+TrOCR writes a line one token at a time. I kept its image encoder and replaced the decoder with one that reads the whole line in a single pass. On the IAM test set it gets **6.44%** of characters wrong, against 4.72% for TrOCR. I am measuring the speed again, because TrOCR's published settings leave its decoder cache off and that slows it down.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/nat-htr-dark.png">
-  <img src="assets/nat-htr-light.png" alt="Character error rate: NAT-HTR 6.44%, TrOCR 4.72%. Time per image: NAT-HTR 16.4 ms, TrOCR 63.0 ms.">
+  <img src="assets/nat-htr-light.png" alt="Character error rate: NAT-HTR 6.44%, TrOCR 4.72%. Time per image: NAT-HTR 16.4 ms, TrOCR with its decoder cache off 63.0 ms.">
 </picture>
 
 [How it works](https://github.com/amirbeigi-dev/NAT-HTR#how-it-works) · [Limitations](https://github.com/amirbeigi-dev/NAT-HTR#limitations)
@@ -33,10 +33,10 @@ TrOCR writes a line one token at a time. I kept its image encoder and replaced t
 
 | Project | What I found or built | Work |
 | --- | --- | --- |
-| [HAR-SVM-PCA](https://github.com/amirbeigi-dev/HAR-SVM-PCA) | Recognises six activities from phone motion data, with 95.1% accuracy on nine people it had never seen | Solo |
+| [HAR-SVM-PCA](https://github.com/amirbeigi-dev/HAR-SVM-PCA) | Recognises six activities from phone motion data, with 95.1% accuracy on nine new people, from 86% to 100% depending on the person | Solo |
 | [Bookstore-API](https://github.com/amirbeigi-dev/Bookstore-API) | A Flask and MongoDB API, packaged with Docker for Kubernetes | Solo |
-| [TSP-Metaheuristics](https://github.com/amirbeigi-dev/TSP-Metaheuristics) | On 200 cities, a greedy route improved by 2-opt beat ant colony and simulated annealing | Team of three |
-| [Collaborative-Filtering-Recommender](https://github.com/amirbeigi-dev/Collaborative-Filtering-Recommender) | Rating prediction in C++17, checked against simple baselines on MovieLens. I wrote the core data structures and input handling | Team of four |
+| [TSP-Metaheuristics](https://github.com/amirbeigi-dev/TSP-Metaheuristics) | Given the same time on 20 maps, simulated annealing beat ant colony and a restarted greedy method | Team of three |
+| [Collaborative-Filtering-Recommender](https://github.com/amirbeigi-dev/Collaborative-Filtering-Recommender) | Rating prediction in C++17, a little better than a strong simple baseline on MovieLens. I wrote the core data structures and input handling | Team of four |
 
 ## Tools
 
