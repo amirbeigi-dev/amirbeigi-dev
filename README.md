@@ -6,6 +6,18 @@ I'm a final-year Artificial Intelligence Engineering student at Bahçeşehir Uni
 
 ## Main projects
 
+### DeRA-Joint: when should a language model search?
+
+Looking up documents can fix a wrong answer or spoil a right one. My capstone team is building a model that predicts which will happen before any search is made. I lead its mathematical design. This is research in progress, and the model is not trained yet.
+
+### [Voice Action Desktop](https://github.com/Vantage-AILabs/Voice-Action-Desktop): a Windows assistant you can talk to
+
+A team of three built an app that opens programs and organizes files from spoken or typed English. My part was understanding the command: I trained DistilBERT and Qwen3-4B (QLoRA), matched spoken names to real files and apps, and worked on evaluation and integration.
+
+DistilBERT got the intent and every detail right on **81–92%** of commands across four synthetic test sets. It has not been tested on an independent set of real user commands.
+
+[Watch the demo](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/docs/DEMO.md)
+
 ### [NAT-HTR](https://github.com/amirbeigi-dev/NAT-HTR): faster handwriting recognition
 
 TrOCR writes a line one token at a time. I kept its image encoder and replaced the decoder with one that reads the whole line in a single pass. It ran about **3.8 times faster** on the IAM test set and made more mistakes.
@@ -16,18 +28,6 @@ TrOCR writes a line one token at a time. I kept its image encoder and replaced t
 </picture>
 
 [How it works](https://github.com/amirbeigi-dev/NAT-HTR#how-it-works) · [Limitations](https://github.com/amirbeigi-dev/NAT-HTR#limitations)
-
-### [Voice Action Desktop](https://github.com/Vantage-AILabs/Voice-Action-Desktop): a Windows assistant you can talk to
-
-A team of three built an app that opens programs and organizes files from spoken or typed English. My part was understanding the command: I trained DistilBERT and Qwen3-4B (QLoRA), matched spoken names to real files and apps, and worked on evaluation and integration.
-
-DistilBERT got the intent and every detail right on **81–92%** of commands across four synthetic test sets. It has not been tested on an independent set of real user commands.
-
-[Watch the demo](https://github.com/Vantage-AILabs/Voice-Action-Desktop/blob/main/docs/DEMO.md)
-
-### DeRA-Joint: when should a language model search?
-
-Looking up documents can fix a wrong answer or spoil a right one. My capstone team is building a model that predicts which will happen before any search is made. I lead its mathematical design. This is research in progress, and the model is not trained yet.
 
 ## Course projects
 
